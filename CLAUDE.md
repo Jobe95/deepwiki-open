@@ -95,3 +95,7 @@ Optional:
 - `DEEPWIKI_CONFIG_DIR` - Custom config directory
 - `PORT` - API port (default: 8001)
 - `LOG_LEVEL`, `LOG_FILE_PATH` - Logging config
+
+## Commit/PR Guidelines
+
+Do not include Claude attribution in commit messages or PRs (no "Generated with Claude Code", no Co-Authored-By).
